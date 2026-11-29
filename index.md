@@ -21,13 +21,37 @@ How do household income, wages, occupation structure and self-reported difficult
 
 I inspected the 2017 ACS PUMS person and household files for New York State, mapped PUMA codes to the five NYC boroughs, applied PUMS sampling weights to compute weighted medians and shares, grouped records by occupation category, wage band and age group, and created bar charts, a treemap and a heatmap to compare the patterns.
 
-### Visualization
+### Findings and Visualizations
+
+**Median household income by area.**
 
 ![Median household income by area](images/income_median_household.png)
 
-### Findings
+Manhattan has the highest weighted median household income (about $85,000) while the Bronx has the lowest (about $36,600); the NYC median (about $60,000) sits below the New York State median (about $67,100).
 
-Manhattan has the highest weighted median household income (about $85,000) while the Bronx has the lowest (about $36,600); the NYC median (about $60,000) sits below the New York State median (about $67,100). Men's average wage is higher than women's in every major occupation category, and difficulty rates rise with age.
+**Average wage by gender and occupation in NYC.**
+
+![Average wage by gender and occupation in NYC](images/wage_by_gender_occupation.png)
+
+Men's average wage is higher than women's in every major occupation category; the gap is widest in Management, Business, Science and Arts occupations.
+
+**Wage distribution: NYC vs New York State.**
+
+![Wage distribution NYC vs New York State](images/wage_distribution.png)
+
+Both NYC and State wage distributions concentrate in lower bands, with a long upper tail of high earners.
+
+**Occupation composition of the NYC workforce.**
+
+![Occupation composition of the NYC workforce](images/occupation_treemap.png)
+
+The treemap shows each occupation subcategory's weighted share of employment in the NYC workforce.
+
+**Difficulties by age group in NYC.**
+
+![Difficulty rates by age group in NYC](images/difficulty_heatmap.png)
+
+Difficulty rates rise with age, most noticeably for ambulatory, independent-living and self-care difficulties in older groups.
 
 ### Limitation
 
